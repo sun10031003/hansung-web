@@ -412,3 +412,12 @@ input[type=file] { font-family: inherit; font-size: 14px; }
   .lead-list .yr { grid-column: 2; justify-self: start; }
 }
 .lb-img { flex-direction: column; gap: 10px; } .lb-img .icon { width: 54px; height: 54px; stroke: rgba(255,255,255,.7); }
+
+/* 사회공헌 대표 사진 */
+.feature-photo { border-radius: 18px; overflow: hidden; background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow); }
+.feature-photo img { width: 100%; aspect-ratio: 16/9; object-fit: cover; object-position: center 40%; }
+.feature-photo figcaption { padding: 18px 24px; }
+.feature-photo b { color: var(--navy); font-size: 18px; display: block; }
+.feature-photo span { color: var(--muted); font-size: 14px; }
+.ina-card { grid-template-columns: 200px 1fr; }
+.ina-card img { width: 200px; height: 200px; object-fit: cover; background: #f8f4ec; padding: 0; border: 1px solid var(--line); }
