@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="김영서(KIM YOUNG SEO) 개인 프로필 홈페이지 — 경험을 가치로, 배움을 미래로">
+  <title>회원가입 | 김영서 — 삶의 경험, 새로운 도전</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><strong>KIM YOUNG SEO</strong><span>PERSONAL PORTFOLIO · 2026</span></a>
+      <nav class="nav" aria-label="주 메뉴">
+        <a href="index.html">홈</a><a href="about.html">자기소개</a><a href="gallery.html">사진</a><a href="interests.html">관심사</a><a href="academics.html">학과소개</a><a href="career.html">직업·경력</a><a href="contribution.html">사회공헌</a><a href="vision.html">미래비전</a><a href="timetable.html">시간표</a><a href="signup.html" class="active">회원가입</a>
+        <a class="ext" href="https://www.hansung.ac.kr" target="_blank" rel="noopener">한성대학교 ↗</a>
+      </nav>
+      <button class="menu-toggle" aria-label="메뉴 열기" aria-expanded="false"><svg class="icon-m" style="width:26px;height:26px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="num">09</p>
+        <h1>회원가입<small>JOIN</small></h1>
+        <div class="gold-bar"></div>
+        <p>홈페이지 소식과 활동 안내를 받아보실 수 있습니다.</p>
+      </div>
+    </section>
+    <section class="block">
+      <div class="container form-wrap">
+        <form id="join-form" class="card form-card" novalidate>
+          <h2>회원 정보 입력</h2>
+          <p class="hint"><span style="color:#c0563b">*</span> 표시는 필수 항목입니다. 입력 내용은 서버로 전송되지 않습니다.</p>
+
+          <div class="row2">
+            <div class="field"><label for="uname">이름<span class="req">*</span></label><input type="text" id="uname" placeholder="홍길동" autocomplete="off"><p class="msg"></p></div>
+            <div class="field"><label for="uid">아이디<span class="req">*</span></label><input type="text" id="uid" placeholder="영문 소문자·숫자 4~12자" autocomplete="off"><p class="msg"></p></div>
+          </div>
+          <div class="row2">
+            <div class="field"><label for="pw">비밀번호<span class="req">*</span></label><input type="password" id="pw" placeholder="영문+숫자 8자 이상"><div class="strength"><div></div></div><p class="msg"></p></div>
+            <div class="field"><label for="pw2">비밀번호 확인<span class="req">*</span></label><input type="password" id="pw2" placeholder="비밀번호 다시 입력"><p class="msg"></p></div>
+          </div>
+          <div class="row2">
+            <div class="field"><label for="email">이메일<span class="req">*</span></label><input type="email" id="email" placeholder="example@email.com"><p class="msg"></p></div>
+            <div class="field"><label for="phone">휴대전화<span class="req">*</span></label><input type="tel" id="phone" placeholder="010-0000-0000"><p class="msg"></p></div>
+          </div>
+          <div class="row2">
+            <div class="field"><label for="birth">생년월일<span class="req">*</span></label><input type="date" id="birth" max="2026-12-31"><p class="msg"></p></div>
+            <div class="field"><label for="dept">소속 / 관심 학과<span class="req">*</span></label>
+              <select id="dept">
+                <option value="">선택하세요</option>
+                <option>AI소프트웨어학과</option><option>융합행정학과</option><option>사회복지 관련 학과</option><option>기타 학과</option><option>일반인 (지역주민)</option>
+              </select><p class="msg"></p></div>
+          </div>
+
+          <div class="field"><span class="lbl">회원 구분<span class="req">*</span></span>
+            <div class="choices"><label class="choice"><input type="radio" name="role" value="재학생"><span>재학생</span></label><label class="choice"><input type="radio" name="role" value="졸업생"><span>졸업생</span></label><label class="choice"><input type="radio" name="role" value="교직원"><span>교직원</span></label><label class="choice"><input type="radio" name="role" value="지역주민"><span>지역주민</span></label><label class="choice"><input type="radio" name="role" value="기타"><span>기타</span></label></div><p class="msg"></p></div>
+
+          <div class="field"><span class="lbl">관심 분야 (복수 선택)<span class="req">*</span></span>
+            <div class="choices"><label class="choice"><input type="checkbox" name="interest" value="인공지능"><span>인공지능</span></label><label class="choice"><input type="checkbox" name="interest" value="사회복지"><span>사회복지</span></label><label class="choice"><input type="checkbox" name="interest" value="사회적경제"><span>사회적경제</span></label><label class="choice"><input type="checkbox" name="interest" value="탄소중립"><span>탄소중립</span></label><label class="choice"><input type="checkbox" name="interest" value="봉사활동"><span>봉사활동</span></label><label class="choice"><input type="checkbox" name="interest" value="영화·여행"><span>영화·여행</span></label></div><p class="msg"></p></div>
+
+          <div class="row2">
+            <div class="field"><label for="level">디지털 활용 수준: <b id="level-out" style="color:var(--gold)">중급</b></label><input type="range" id="level" min="1" max="5" value="3"></div>
+            <div class="field"><label for="color">좋아하는 색 (프로필 테두리)</label><input type="color" id="color" value="#b8945a"></div>
+          </div>
+
+          <div class="field"><label for="photo">프로필 사진</label><input type="file" id="photo" accept="image/*"></div>
+
+          <div class="field"><label for="intro">가입 인사</label><textarea id="intro" maxlength="300" placeholder="간단한 자기소개나 남기고 싶은 말을 적어 주세요."></textarea><p class="msg" id="intro-count">0 / 300자</p></div>
+
+          <div class="field"><label class="agree"><input type="checkbox" id="agree"> <span><b>[필수]</b> 개인정보 수집·이용에 동의합니다. 입력한 정보는 회원 관리 목적으로만 사용됩니다.</span></label></div>
+          <div class="field"><label class="agree"><input type="checkbox" id="news"> <span>[선택] 봉사활동 및 홈페이지 소식을 이메일로 받겠습니다.</span></label></div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-gold">가입하기</button>
+            <button type="reset" class="btn btn-ghost">다시 쓰기</button>
+          </div>
+        </form>
+
+        <aside class="card side-card preview">
+          <h3>입력 미리보기</h3>
+          <div class="preview-avatar"><span>?</span></div>
+          <dl>
+            <dt>이름</dt><dd id="pv-uname">-</dd>
+            <dt>아이디</dt><dd id="pv-uid">-</dd>
+            <dt>이메일</dt><dd id="pv-email">-</dd>
+            <dt>구분</dt><dd id="pv-role">-</dd>
+            <dt>학과</dt><dd id="pv-dept">-</dd>
+            <dt>관심</dt><dd id="pv-interest">-</dd>
+          </dl>
+          <div class="meter">필수 항목 작성률 <b id="meter-pct" style="color:var(--navy)">0%</b><div class="bar"><div></div></div></div>
+        </aside>
+      </div>
+    </section>
+    <div class="modal" role="dialog" aria-modal="true">
+      <div class="modal-box">
+        <div class="check">✓</div>
+        <h3><span id="done-name"></span>님, 가입을 환영합니다!</h3>
+        <p>입력하신 정보가 정상적으로 확인되었습니다.<br>(과제용 화면으로, 실제 저장되지는 않습니다.)</p>
+        <button class="btn btn-gold">확인</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-links">
+        <a href="timetable.html">시간표</a>
+        <a href="signup.html">회원가입</a>
+        <a href="https://www.hansung.ac.kr" target="_blank" rel="noopener">학교 홈페이지</a>
+      </div>
+      <p class="copy">김영서 · 한성대학교 AI소프트웨어학과 / 융합행정학과 · 학번 2406002<br>© 2026 KIM YOUNG SEO. All Rights Reserved.</p>
+    </div>
+  </footer>
+  <button class="to-top" aria-label="맨 위로">↑</button>
+  <script src="js/common.js"></script>
+  <script src="js/signup.js"></script>
+</body>
+</html>

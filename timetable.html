@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="김영서(KIM YOUNG SEO) 개인 프로필 홈페이지 — 경험을 가치로, 배움을 미래로">
+  <title>시간표 | 김영서 — 삶의 경험, 새로운 도전</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><strong>KIM YOUNG SEO</strong><span>PERSONAL PORTFOLIO · 2026</span></a>
+      <nav class="nav" aria-label="주 메뉴">
+        <a href="index.html">홈</a><a href="about.html">자기소개</a><a href="gallery.html">사진</a><a href="interests.html">관심사</a><a href="academics.html">학과소개</a><a href="career.html">직업·경력</a><a href="contribution.html">사회공헌</a><a href="vision.html">미래비전</a><a href="timetable.html" class="active">시간표</a><a href="signup.html">회원가입</a>
+        <a class="ext" href="https://www.hansung.ac.kr" target="_blank" rel="noopener">한성대학교 ↗</a>
+      </nav>
+      <button class="menu-toggle" aria-label="메뉴 열기" aria-expanded="false"><svg class="icon-m" style="width:26px;height:26px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="num">08</p>
+        <h1>시간표<small>TIMETABLE</small></h1>
+        <div class="gold-bar"></div>
+        <p>2026학년도 2학기 한성대학교 미래인재학부 수업 시간표 — 김영서 (2406002)</p>
+      </div>
+    </section>
+    <section class="block">
+      <div class="container">
+        <div class="tt-legend">
+          <span><i style="background:#dbe4ef;border-left:4px solid #2b4066"></i>주전공 · AI소프트웨어학과</span>
+          <span><i style="background:#e9dcc4;border-left:4px solid #b8945a"></i>복수전공 · 융합행정학과</span>
+          <span><i style="background:#e3efe6;border-left:4px solid #4a8b63"></i>교양 · K-MOOC</span>
+        </div>
+        <div class="tt-wrap">
+          <table class="tt">
+            <thead><tr><th>시간</th><th>월</th><th>화</th><th>수</th><th>목</th><th>금</th><th>토</th></tr></thead>
+            <tbody id="tt-body"></tbody>
+          </table>
+        </div>
+        <h3 style="color:var(--navy);margin:30px 0 12px;font-size:18px">온라인 · 시간 미지정 과목</h3>
+        <div class="grid g3" id="tt-online"></div>
+        <div class="tt-sum">
+          <div>총 학점<b id="sum-all"></b></div><div>주전공<b id="sum-ai"></b></div><div>복수전공<b id="sum-pa"></b></div><div>교양 · K-MOOC<b id="sum-ge"></b></div><div>수강 과목<b id="sum-cnt"></b></div>
+        </div>
+        <div class="card tt-detail"><p class="eyebrow" style="margin-bottom:10px">Course Detail</p><dl></dl></div>
+        <p class="sec-lead" style="margin-top:22px">과목에 마우스를 올리면 같은 과목이 강조되고, 클릭하면 과목 코드·이수구분·담당 교수·강의실·수업 시간이 표시됩니다.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-links">
+        <a href="timetable.html">시간표</a>
+        <a href="signup.html">회원가입</a>
+        <a href="https://www.hansung.ac.kr" target="_blank" rel="noopener">학교 홈페이지</a>
+      </div>
+      <p class="copy">김영서 · 한성대학교 AI소프트웨어학과 / 융합행정학과 · 학번 2406002<br>© 2026 KIM YOUNG SEO. All Rights Reserved.</p>
+    </div>
+  </footer>
+  <button class="to-top" aria-label="맨 위로">↑</button>
+  <script src="js/common.js"></script>
+  <script src="js/timetable.js"></script>
+</body>
+</html>
